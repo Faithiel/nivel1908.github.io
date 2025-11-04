@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Daniel Reynadi Aritonang — Junior Web Developer</title>
+  <meta name="description" content="Junior Web Developer | Portfolio & Services">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="avatar">
+           <img src="pp.jpg" alt="Daniel Reynadi" class="profile-pic">
+        </div>
+        <div>
+          <h1>Daniel Reynadi Aritonang</h1>
+          <p class="muted">Junior Web Developer | Learner & Creator</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#links">Links</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <h2>Building simple, clean, and responsive websites.</h2>
+            <p class="lead">I create portfolios, profile pages, landing pages, and small web projects. Always learning, always improving.</p>
+            <div class="hero-actions">
+              <a href="#services" class="btn">My Services</a>
+              <a href="#contact" class="btn ghost">Order Now</a>
+            </div>
+          </div>
+          <aside class="hero-card">
+            <div class="card-avatar">
+              <img src="pp.jpg" alt="Daniel Reynadi" class="profile-pic">
+            </div>
+            <h3>Daniel R. Aritonang</h3>
+            <p class="muted">Web developer pemula — cepat belajar & teliti</p>
+            <a href="CV porto.pdf" download class="btn-download">
+              Download CV
+              </a>   
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Portfolio -->
+    <section id="about" class="section">
+      <div class="container">
+        <h3>About Me</h3>
+        <div class="about-grid">
+          <div class="about-photo">
+             <img src="pp.jpg" alt="Daniel Reynadi" class="profile-pic">
+          </div>
+          <div>
+            <p>Hi! I'm Daniel — a junior web developer passionate about learning and creating. I build simple and fast websites using HTML, CSS, and JavaScript. I enjoy making clean designs that work on both desktop and mobile.</p>
+            <p class="muted">Skills: HTML · CSS · JavaScript · Responsive Design · Git · Basic Node.js</p>
+            <div class="badges">
+              <span>Portfolio</span>
+              <span>Landing Page</span>
+              <span>Profile Page</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Freelance -->
+    <section id="services" class="section alt">
+      <div class="container">
+        <h3>Services</h3>
+        <div class="cards">
+          <article class="card">
+            <h4>Portfolio Website</h4>
+            <p>One-page personal portfolio — responsive & easy to update.</p>
+            <p class="price">Starting at <strong>Rp100.000</strong></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bio Links -->
+    <section id="links" class="section">
+      <div class="container small-center">
+        <h3>Find Me Online</h3>
+        <div class="links-list">
+          <a href="https://lynk.id/niel0804" target="_blank">🌐 Lynk.id</a>
+          <a href="https://github.com/nivel1908" target="_blank">💼 GitHub</a>
+          <a href="https://www.instagram.com/faith._el/" target="_blank">📷 Instagram</a>
+          <a href="mailto:danielaritonang634@gmail.com">✉️ Email</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Landing / CTA -->
+    <section class="section cta-section alt">
+      <div class="container small-center">
+        <h3>Need a simple website fast?</h3>
+        <p class="lead muted">I can deliver a clean landing page or portfolio in a few days. Let's discuss your project.</p>
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h3>Contact</h3>
+        <div class="contact-grid">
+          <div>
+            <p class="muted">Interested in working together? Send a message or order via Lynk.id/WhatsApp.</p>
+            <ul class="contact-list">
+              <li>WhatsApp: <a href="https://wa.me/62895385307219" target="_blank">+62 895-3853-07219</a></li>
+              <li>Email: <a href="mailto:danielaritonang634@gmail.com">danielaritonang634@gmail.com</a></li>
+              <li>Lynk: <a href="https://lynk.id/niel0804" target="_blank">lynk.id/niel0804</a></li>
+            </ul>
+          </div>
+          <form class="contact-form" action="mailto:daniel@example.com" method="post" enctype="text/plain">
+            <label>Name<input type="text" name="name" required></label>
+            <label>Email<input type="email" name="email" required></label>
+            <label>Message<textarea name="message" rows="4" required></textarea></label>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container small-center">
+      <p>© 2025 Daniel Reynadi Aritonang — Built with ❤️ using HTML & CSS</p>
+    </div>
+  </footer>
+
+  <script>
+    // smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target=document.querySelector(a.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth'});
+      });
+    });
+  </script>
+</body>
+</html>
